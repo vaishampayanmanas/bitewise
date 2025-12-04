@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Bitewise</title>
+</head>
+<body>
+    <header id="header" class="header flex-row">
+        <h1 class="header--title">Bitewise</h1>
+        <a class="header--link link" href="#">Home</a>
+        <a class="header--link link" href="#section-about-us">About Us</a>
+        <a class="header--link link" href="#section-testimonials">Testimonials</a>
+        <a class="header--link link" href="#section-signup">Signup</a>
+    </header>
+    <main class="body">
+        <h1 class="body--front--heading">Bitewise</h1>
+        <p class="body--front-description">The go-to app for healthy eating</p>
+        <section class="body--front--features">
+            <article class="body--front--feature">
+                <i class="feature--logo fa-solid fa-heart fa-3x"></i>
+                <h2 class="body--front--feature--heading">Healthy food approved by Professionals</h2>
+                <p class="body--front--feature--description">The meals we prepare go through multiple steps of refining to maximise the nutritional value.</p>
+            </article>
+            <article class="body--front--feature">
+                <i class="feature--logo fa-solid fa-bolt-lightning fa-3x"></i>
+                <h2 class="body--front--feature--heading">Lightning Fast Deliveries</h2>
+                <p class="body--front--feature--description">Get your healthy meals delivered to your doorstep in no time.</p>
+            </article>
+            <article class="body--front--feature">
+                <i class="feature--logo fa-solid fa-sliders fa-3x"></i>
+                <h2 class="body--front--feature--heading">Build your own diet with restrictions</h2>
+                <p class="body--front--feature--description">Build and optimise your own diets to be balanced or set restrictions and generate one automatically.</p>
+            </article>
+            <article class="body--front--feature">
+                <i class="feature--logo fa-solid fa-infinity fa-3x"></i>
+                <h2 class="body--front--feature--heading">Massive variety of food</h2>
+                <p class="body--front--feature--description">We serve a massive variety of foods that you can mix and match in your diet.</p>
+            </article>
+        </section>
+        <a href="#section-signup" class="body--front--get-started button">Eat Better</a>
+        <section id="section-about-us" class="about section">
+            <h2 class="section--heading about--heading">About Us</h2>
+            <img class="section-image about--image" src="AboutUs.jpg" alt="">
+            <p class="section--description about--description">We are an agro-based industry whose goal is to provide delicious yet healthy food to people all over the world. We take suport from world-class chefs and dietitians to serve the best quality food possible, both health-wise and taste-wise. Everyday, we serve tens of thousands of healthy meals to people over the globe and who help us constantly improve our services. Help yourself by maintaining a healthier lifestyle, your future-you will really thank you.</p>
+        </section>
+        <section id="section-testimonials" class="testimonials section">
+            <h2 class="section--heading">Testimonials</h2>
+            <div class="testimonials--container">
+                <button class="button button--prev">&larr;</button>
+                <div class="cards-container">
+                    <article class="testimonial visible">
+                        <p class="testimonial--text">"Bitewise has completely transformed my eating habits. The meals are not only healthy but also incredibly delicious. I've never felt better!"</p>
+                        <h3 class="testimonial--author">- Sarah L.</h3>
+                    </article>
+                    <article class="testimonial">
+                        <p class="testimonial--text">"As someone with dietary restrictions, Bitewise made it easy for me to find meals that fit my needs. The customization options are fantastic!"</p>
+                        <h3 class="testimonial--author">- Mark D.</h3>
+                    </article>
+                    <article class="testimonial">
+                        <p class="testimonial--text">"The delivery service is lightning fast! I can always count on Bitewise to get my meals to me on time, fresh and ready to eat. It really works!"</p>
+                        <h3 class="testimonial--author">- Emily R.</h3>
+                    </article>
+                    <article class="testimonial">
+                        <p class="testimonial--text">"I love the variety of food options available. Bitewise keeps my diet exciting and balanced. Highly recommend to anyone looking to eat healthier!"</p>
+                        <h3 class="testimonial--author">- James K.</h3>
+                    </article>
+                    <article class="testimonial">
+                        <p class="testimonial--text">"Bitewise has made healthy eating so convenient. The meals are well-balanced and tasty, making it easy for me to stick to my nutrition goals."</p>
+                        <h3 class="testimonial--author">- Olivia M.</h3>
+                    </article>
+                </div>
+
+                <button class="button button--next">&rarr;</button>
+            </div>
+        </section>
+        <section id="section-signup" class="section signup">
+            <h2 class="section--heading signup--heading">Start Eating Healthy!</h2>
+            <form action="" method="get" class="signup--form">
+                <input type="email" placeholder="email" class="signup--input" required>
+                <input type="password" placeholder="password" class="signup--input" required>
+                <input type="password" placeholder="password(again)" class="signup--input" required>
+                <input type="submit" value="Sign Up" class="signup--submit button">
+            </form>
+            <img class="section-image signup--image" src="signup-image.avif">
+        </section>
+    </main>
+    <footer class="footer">
+        <p class="footer--text">© {year} Bitewise. All rights reserved.</p>
+    </footer>
+    <script src="https://kit.fontawesome.com/feabae7802.js" crossorigin="anonymous"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
